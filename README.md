@@ -1,3 +1,7 @@
+# Ссылка на GitHub
+
+https://github.com/whatislav/task_effort_estimation
+
 # Effort Estimation (Semantic Similarity + GA)
 
 ML-проект итоговой аттестации: оценка трудоёмкости IT-задач (story points) по тексту требований на основе семантического сходства с историческими user stories.
