@@ -1,0 +1,137 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: effort_estimation
+      POSTGRES_USER: effort
+      POSTGRES_PASSWORD: effort
+    ports:
+      - "15432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ../sql/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+      - ../sql/layers.sql:/docker-entrypoint-initdb.d/02_layers.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U effort -d effort_estimation"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  kafka:
+    image: apache/kafka:3.8.0
+    hostname: kafka
+    ports:
+      - "9092:9092"
+    environment:
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: PLAINTEXT://0.0.0.0:9092,PLAINTEXT_INTERNAL://0.0.0.0:29092,CONTROLLER://0.0.0.0:9093
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://localhost:9092,PLAINTEXT_INTERNAL://kafka:29092
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT,PLAINTEXT_INTERNAL:PLAINTEXT
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT_INTERNAL
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "true"
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/kafka/bin/kafka-topics.sh --bootstrap-server localhost:9092 --list || exit 1"]
+      interval: 10s
+      timeout: 10s
+      retries: 12
+      start_period: 25s
+
+  api:
+    build:
+      context: ..
+      dockerfile: deployment/Dockerfile
+    ports:
+      - "8000:8000"
+    environment: &app-env
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: 5432
+      POSTGRES_DB: effort_estimation
+      POSTGRES_USER: effort
+      POSTGRES_PASSWORD: effort
+      REDIS_HOST: redis
+      REDIS_PORT: 6379
+      KAFKA_BOOTSTRAP: kafka:29092
+      KAFKA_TOPIC: stories.raw
+      KAFKA_TOPIC_FEATURES: stories.features
+      KAFKA_TOPIC_DLQ: stories.dlq
+      KAFKA_GROUP: effort-feature-writers
+    volumes:
+      - ../models/artifacts:/app/models/artifacts
+      - ../data:/app/data
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      kafka:
+        condition: service_healthy
+
+  etl:
+    build:
+      context: ..
+      dockerfile: deployment/Dockerfile
+    environment:
+      <<: *app-env
+    volumes:
+      - ../data:/app/data
+    command: ["python", "-m", "src.etl_pipeline", "--postgres"]
+    restart: "no"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  kafka-producer:
+    build:
+      context: ..
+      dockerfile: deployment/Dockerfile
+    environment:
+      <<: *app-env
+      STREAM_LIMIT: "20"
+    volumes:
+      - ../data:/app/data
+    command: ["python", "-m", "streaming.producer"]
+    restart: "no"
+    depends_on:
+      kafka:
+        condition: service_healthy
+      etl:
+        condition: service_completed_successfully
+
+  kafka-consumer:
+    build:
+      context: ..
+      dockerfile: deployment/Dockerfile
+    environment:
+      <<: *app-env
+      STREAM_MAX_MESSAGES: ""
+    volumes:
+      - ../data:/app/data
+    command: ["python", "-m", "streaming.consumer"]
+    restart: unless-stopped
+    depends_on:
+      kafka:
+        condition: service_healthy
+      postgres:
+        condition: service_healthy
+      etl:
+        condition: service_completed_successfully
+
+volumes:
+  pgdata:
