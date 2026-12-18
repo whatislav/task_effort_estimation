@@ -1,0 +1,107 @@
+{
+  "split_sizes": {
+    "train": 59,
+    "val": 20,
+    "test": 20
+  },
+  "classical": {
+    "linear_regression": {
+      "params": {},
+      "test_metrics": {
+        "MAE": 3.0393627285957336,
+        "RMSE": 3.4551223133519056,
+        "MBRE": 1.6624025099877404,
+        "Pred(25)": 0.15
+      },
+      "cv_best_score": null
+    },
+    "random_forest": {
+      "params": {
+        "max_depth": 3,
+        "min_samples_leaf": 2,
+        "n_estimators": 50
+      },
+      "test_metrics": {
+        "MAE": 1.2849226543492516,
+        "RMSE": 1.4396111795329725,
+        "MBRE": 0.7537371011535662,
+        "Pred(25)": 0.2
+      },
+      "cv_best_score": 2.805633964538036
+    },
+    "gradient_boosting": {
+      "params": {
+        "learning_rate": 0.05,
+        "max_depth": 3,
+        "n_estimators": 50
+      },
+      "test_metrics": {
+        "MAE": 1.3282225460840977,
+        "RMSE": 1.4807018076402507,
+        "MBRE": 0.7336041093499359,
+        "Pred(25)": 0.3
+      },
+      "cv_best_score": 2.523747265544403
+    },
+    "svr": {
+      "params": {
+        "C": 2.0,
+        "epsilon": 0.2,
+        "kernel": "rbf"
+      },
+      "test_metrics": {
+        "MAE": 1.188425584631074,
+        "RMSE": 1.5157133861911767,
+        "MBRE": 0.6920763749637687,
+        "Pred(25)": 0.35
+      },
+      "cv_best_score": 2.0381865128361256
+    },
+    "decision_tree": {
+      "params": {
+        "max_depth": 6,
+        "min_samples_leaf": 1
+      },
+      "test_metrics": {
+        "MAE": 1.7077272727272728,
+        "RMSE": 2.331386439961856,
+        "MBRE": 0.8412482067351255,
+        "Pred(25)": 0.3
+      },
+      "cv_best_score": 2.6998733776511554
+    },
+    "ridge": {
+      "params": {
+        "alpha": 0.1
+      },
+      "test_metrics": {
+        "MAE": 1.316989541053772,
+        "RMSE": 1.4715847672411717,
+        "MBRE": 0.737999853087548,
+        "Pred(25)": 0.3
+      },
+      "cv_best_score": 2.0451483682349876
+    }
+  },
+  "classical_best": "svr",
+  "baseline_equal_weights": {
+    "MAE": 1.3497801635990023,
+    "RMSE": 1.7309663574263405,
+    "MBRE": 0.8149577503264591,
+    "Pred(25)": 0.25
+  },
+  "hybrid_ga": {
+    "MAE": 1.2695378022179553,
+    "RMSE": 1.5977295622584133,
+    "MBRE": 0.758925735130252,
+    "Pred(25)": 0.5
+  },
+  "model_load_check": {
+    "k": 5,
+    "model_name": "all-MiniLM-L6-v2",
+    "is_trained": true,
+    "n_tasks": 59,
+    "dimension": 384,
+    "smoke_prediction": 5.26141098486427
+  }
+}

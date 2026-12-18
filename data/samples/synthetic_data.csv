@@ -1,0 +1,501 @@
+description,effort
+Develop admin dashboard with charts refactor doc,16.0
+Implement user login with OAuth bug refactor,8.7
+Develop admin dashboard with charts feature bug,11.3
+Deploy application to cloud server doc feature,19.0
+Create database schema for inventory doc bug,6.5
+Create database schema for inventory feature refactor,20.5
+Build REST API for product catalog bug doc,9.2
+Deploy application to cloud server bug doc,7.5
+Implement user login with OAuth bug doc,22.1
+Fix bug in payment gateway feature refactor,8.1
+Develop admin dashboard with charts bug refactor,8.1
+Design responsive frontend page doc bug,26.1
+Build REST API for product catalog feature doc,15.5
+Design responsive frontend page doc refactor,8.2
+Integrate third-party email service doc feature,7.6
+Develop admin dashboard with charts feature refactor,18.9
+Build REST API for product catalog bug feature,14.0
+Build REST API for product catalog doc refactor,16.6
+Integrate third-party email service feature doc,14.2
+Fix bug in payment gateway refactor feature,4.2
+Build REST API for product catalog doc feature,13.9
+Design responsive frontend page bug refactor,4.5
+Integrate third-party email service feature doc,13.1
+Fix bug in payment gateway bug refactor,23.2
+Deploy application to cloud server doc feature,11.9
+Implement user login with OAuth refactor feature,15.2
+Optimize SQL query performance refactor doc,3.7
+Implement user login with OAuth refactor feature,13.8
+Write unit tests for authentication module bug feature,15.8
+Fix bug in payment gateway bug doc,23.4
+Integrate third-party email service feature bug,6.8
+Design responsive frontend page feature bug,10.7
+Fix bug in payment gateway doc feature,20.0
+Integrate third-party email service refactor doc,6.9
+Create database schema for inventory bug refactor,13.6
+Implement user login with OAuth refactor bug,2.6
+Optimize SQL query performance bug doc,28.4
+Write unit tests for authentication module refactor doc,17.1
+Develop admin dashboard with charts doc feature,8.3
+Build REST API for product catalog refactor feature,13.4
+Optimize SQL query performance bug doc,23.5
+Optimize SQL query performance refactor bug,9.3
+Build REST API for product catalog feature refactor,16.8
+Write unit tests for authentication module refactor bug,15.4
+Write unit tests for authentication module refactor doc,17.0
+Build REST API for product catalog doc feature,14.6
+Integrate third-party email service refactor doc,8.1
+Create database schema for inventory doc bug,11.1
+Create database schema for inventory feature refactor,16.7
+Develop admin dashboard with charts doc refactor,7.5
+Integrate third-party email service feature doc,16.6
+Build REST API for product catalog refactor doc,10.2
+Fix bug in payment gateway refactor doc,23.6
+Build REST API for product catalog refactor bug,11.2
+Build REST API for product catalog refactor doc,18.1
+Integrate third-party email service refactor bug,14.9
+Implement user login with OAuth doc feature,3.3
+Create database schema for inventory feature bug,13.4
+Build REST API for product catalog doc feature,10.7
+Write unit tests for authentication module feature refactor,23.0
+Deploy application to cloud server refactor bug,15.0
+Create database schema for inventory refactor feature,16.6
+Integrate third-party email service bug doc,7.8
+Create database schema for inventory refactor bug,15.6
+Design responsive frontend page feature doc,9.6
+Write unit tests for authentication module doc bug,21.7
+Develop admin dashboard with charts doc bug,10.9
+Create database schema for inventory bug feature,13.0
+Deploy application to cloud server feature doc,10.7
+Fix bug in payment gateway refactor feature,11.7
+Integrate third-party email service bug refactor,12.7
+Integrate third-party email service doc refactor,13.1
+Build REST API for product catalog feature bug,10.9
+Design responsive frontend page doc refactor,12.1
+Develop admin dashboard with charts feature refactor,7.8
+Fix bug in payment gateway feature doc,24.6
+Integrate third-party email service bug feature,17.2
+Deploy application to cloud server feature refactor,15.4
+Implement user login with OAuth feature doc,7.2
+Develop admin dashboard with charts refactor doc,10.0
+Design responsive frontend page doc refactor,5.6
+Deploy application to cloud server feature refactor,17.7
+Create database schema for inventory refactor doc,20.0
+Build REST API for product catalog bug doc,2.0
+Integrate third-party email service refactor doc,7.4
+Deploy application to cloud server bug doc,9.0
+Design responsive frontend page feature refactor,10.8
+Implement user login with OAuth refactor doc,7.7
+Fix bug in payment gateway refactor feature,10.9
+Create database schema for inventory feature doc,14.0
+Create database schema for inventory feature doc,18.2
+Develop admin dashboard with charts doc refactor,18.9
+Develop admin dashboard with charts bug doc,2.6
+Optimize SQL query performance feature bug,4.3
+Write unit tests for authentication module bug refactor,19.2
+Fix bug in payment gateway bug feature,25.1
+Deploy application to cloud server refactor doc,11.6
+Build REST API for product catalog refactor feature,15.5
+Deploy application to cloud server bug feature,13.0
+Fix bug in payment gateway feature refactor,8.5
+Deploy application to cloud server refactor doc,10.2
+Deploy application to cloud server refactor feature,19.2
+Create database schema for inventory refactor doc,17.3
+Optimize SQL query performance doc refactor,4.4
+Implement user login with OAuth feature doc,9.7
+Develop admin dashboard with charts refactor feature,13.8
+Develop admin dashboard with charts refactor bug,13.8
+Create database schema for inventory refactor doc,13.3
+Implement user login with OAuth feature doc,8.5
+Deploy application to cloud server feature refactor,14.9
+Optimize SQL query performance refactor doc,1.0
+Fix bug in payment gateway feature refactor,11.9
+Integrate third-party email service refactor feature,20.1
+Write unit tests for authentication module doc feature,26.9
+Integrate third-party email service bug doc,10.6
+Develop admin dashboard with charts doc refactor,18.6
+Create database schema for inventory refactor bug,11.9
+Deploy application to cloud server refactor doc,5.7
+Implement user login with OAuth refactor doc,14.3
+Optimize SQL query performance bug refactor,7.5
+Deploy application to cloud server bug doc,13.6
+Fix bug in payment gateway refactor bug,24.2
+Build REST API for product catalog feature bug,17.8
+Develop admin dashboard with charts doc bug,8.2
+Build REST API for product catalog feature bug,9.2
+Develop admin dashboard with charts doc bug,12.4
+Deploy application to cloud server feature bug,12.0
+Deploy application to cloud server refactor feature,15.9
+Design responsive frontend page bug refactor,10.2
+Build REST API for product catalog feature refactor,12.0
+Develop admin dashboard with charts bug doc,4.9
+Deploy application to cloud server feature bug,15.1
+Optimize SQL query performance refactor doc,4.9
+Create database schema for inventory refactor doc,12.9
+Create database schema for inventory doc refactor,9.2
+Design responsive frontend page doc refactor,11.1
+Optimize SQL query performance doc bug,25.4
+Develop admin dashboard with charts feature refactor,17.4
+Integrate third-party email service bug refactor,13.6
+Write unit tests for authentication module bug feature,14.5
+Design responsive frontend page bug refactor,13.5
+Optimize SQL query performance refactor bug,12.6
+Deploy application to cloud server doc feature,5.8
+Create database schema for inventory bug doc,7.4
+Develop admin dashboard with charts feature doc,12.5
+Integrate third-party email service feature bug,15.6
+Integrate third-party email service bug feature,9.5
+Integrate third-party email service feature bug,8.4
+Fix bug in payment gateway feature refactor,11.0
+Build REST API for product catalog bug doc,8.6
+Design responsive frontend page refactor feature,9.5
+Write unit tests for authentication module feature bug,24.7
+Optimize SQL query performance refactor feature,7.6
+Write unit tests for authentication module refactor doc,23.5
+Implement user login with OAuth refactor bug,11.6
+Develop admin dashboard with charts feature bug,13.6
+Build REST API for product catalog doc feature,11.7
+Design responsive frontend page doc bug,20.9
+Implement user login with OAuth feature doc,2.6
+Write unit tests for authentication module feature refactor,21.3
+Design responsive frontend page refactor feature,9.1
+Write unit tests for authentication module bug refactor,24.6
+Optimize SQL query performance bug doc,22.3
+Optimize SQL query performance feature bug,5.4
+Optimize SQL query performance refactor feature,12.9
+Develop admin dashboard with charts doc bug,12.8
+Create database schema for inventory doc refactor,13.6
+Create database schema for inventory bug feature,12.8
+Create database schema for inventory bug doc,8.5
+Create database schema for inventory doc feature,13.5
+Develop admin dashboard with charts refactor feature,19.2
+Develop admin dashboard with charts doc bug,11.4
+Optimize SQL query performance feature doc,2.8
+Fix bug in payment gateway bug feature,24.7
+Fix bug in payment gateway bug feature,28.6
+Design responsive frontend page refactor doc,13.7
+Write unit tests for authentication module bug doc,19.0
+Integrate third-party email service feature bug,12.9
+Fix bug in payment gateway bug refactor,22.5
+Design responsive frontend page doc refactor,10.4
+Integrate third-party email service feature doc,9.3
+Write unit tests for authentication module doc bug,13.3
+Optimize SQL query performance bug feature,4.9
+Deploy application to cloud server refactor feature,14.0
+Write unit tests for authentication module doc refactor,22.6
+Implement user login with OAuth doc bug,22.4
+Write unit tests for authentication module bug feature,24.9
+Create database schema for inventory refactor feature,14.9
+Create database schema for inventory feature refactor,17.3
+Write unit tests for authentication module doc feature,12.0
+Deploy application to cloud server feature doc,13.1
+Write unit tests for authentication module refactor feature,24.7
+Build REST API for product catalog refactor bug,9.4
+Develop admin dashboard with charts bug feature,11.5
+Write unit tests for authentication module refactor doc,18.3
+Fix bug in payment gateway feature doc,27.8
+Design responsive frontend page doc bug,26.2
+Optimize SQL query performance doc bug,23.3
+Build REST API for product catalog bug doc,8.1
+Fix bug in payment gateway doc feature,18.7
+Create database schema for inventory doc feature,11.7
+Fix bug in payment gateway feature refactor,5.1
+Implement user login with OAuth feature doc,10.2
+Create database schema for inventory refactor bug,18.1
+Create database schema for inventory bug doc,11.2
+Integrate third-party email service bug refactor,12.1
+Optimize SQL query performance bug doc,21.0
+Build REST API for product catalog refactor feature,16.0
+Optimize SQL query performance feature refactor,10.0
+Build REST API for product catalog doc feature,14.7
+Create database schema for inventory refactor feature,21.1
+Write unit tests for authentication module refactor feature,23.3
+Design responsive frontend page refactor doc,13.9
+Develop admin dashboard with charts feature refactor,15.3
+Build REST API for product catalog doc refactor,7.4
+Optimize SQL query performance feature bug,4.5
+Integrate third-party email service bug feature,9.5
+Integrate third-party email service refactor bug,10.5
+Build REST API for product catalog doc refactor,12.0
+Integrate third-party email service feature doc,8.2
+Fix bug in payment gateway feature doc,24.6
+Create database schema for inventory refactor doc,13.3
+Write unit tests for authentication module bug refactor,22.4
+Write unit tests for authentication module doc bug,15.8
+Write unit tests for authentication module feature doc,21.1
+Fix bug in payment gateway bug feature,26.2
+Design responsive frontend page bug feature,10.1
+Implement user login with OAuth feature doc,4.8
+Optimize SQL query performance doc feature,2.6
+Build REST API for product catalog bug refactor,15.4
+Implement user login with OAuth bug feature,10.5
+Implement user login with OAuth doc bug,26.4
+Fix bug in payment gateway doc bug,17.1
+Design responsive frontend page bug feature,10.7
+Fix bug in payment gateway refactor bug,30.3
+Build REST API for product catalog bug feature,14.3
+Deploy application to cloud server doc refactor,6.9
+Fix bug in payment gateway feature bug,20.4
+Integrate third-party email service bug doc,4.7
+Design responsive frontend page refactor feature,12.7
+Create database schema for inventory refactor feature,12.4
+Develop admin dashboard with charts refactor feature,13.8
+Create database schema for inventory doc bug,15.0
+Write unit tests for authentication module bug feature,17.7
+Deploy application to cloud server feature bug,11.6
+Fix bug in payment gateway doc bug,21.3
+Create database schema for inventory refactor doc,15.1
+Integrate third-party email service doc feature,11.7
+Deploy application to cloud server doc feature,19.5
+Build REST API for product catalog bug doc,7.8
+Develop admin dashboard with charts doc bug,4.5
+Write unit tests for authentication module refactor feature,23.8
+Deploy application to cloud server feature doc,11.2
+Optimize SQL query performance feature refactor,12.1
+Design responsive frontend page bug refactor,10.0
+Deploy application to cloud server feature doc,10.0
+Build REST API for product catalog bug refactor,15.5
+Develop admin dashboard with charts doc refactor,16.6
+Design responsive frontend page bug doc,20.9
+Write unit tests for authentication module refactor bug,19.5
+Write unit tests for authentication module bug doc,13.1
+Integrate third-party email service bug feature,11.9
+Optimize SQL query performance doc refactor,1.0
+Design responsive frontend page bug refactor,10.0
+Fix bug in payment gateway bug doc,22.5
+Design responsive frontend page bug refactor,11.5
+Implement user login with OAuth bug doc,27.3
+Create database schema for inventory doc feature,14.1
+Fix bug in payment gateway doc feature,27.1
+Develop admin dashboard with charts feature refactor,21.3
+Optimize SQL query performance feature bug,8.9
+Build REST API for product catalog bug feature,11.1
+Fix bug in payment gateway bug refactor,23.3
+Deploy application to cloud server doc refactor,16.0
+Develop admin dashboard with charts feature doc,15.0
+Design responsive frontend page feature bug,6.9
+Deploy application to cloud server feature refactor,15.4
+Optimize SQL query performance refactor bug,9.8
+Build REST API for product catalog doc refactor,13.1
+Fix bug in payment gateway refactor feature,9.2
+Create database schema for inventory feature bug,15.2
+Build REST API for product catalog refactor feature,19.3
+Implement user login with OAuth feature bug,16.2
+Implement user login with OAuth feature refactor,10.5
+Optimize SQL query performance doc bug,29.3
+Develop admin dashboard with charts feature bug,5.1
+Write unit tests for authentication module doc refactor,24.7
+Optimize SQL query performance feature bug,12.2
+Integrate third-party email service bug doc,13.6
+Develop admin dashboard with charts doc bug,8.8
+Create database schema for inventory feature refactor,22.6
+Develop admin dashboard with charts bug refactor,11.0
+Optimize SQL query performance doc feature,2.8
+Create database schema for inventory doc feature,11.7
+Design responsive frontend page bug doc,24.7
+Develop admin dashboard with charts refactor bug,13.6
+Develop admin dashboard with charts doc bug,12.8
+Create database schema for inventory feature doc,17.6
+Design responsive frontend page doc feature,9.6
+Implement user login with OAuth feature bug,11.3
+Build REST API for product catalog feature doc,11.3
+Optimize SQL query performance refactor doc,9.9
+Write unit tests for authentication module bug feature,21.5
+Optimize SQL query performance refactor bug,14.2
+Deploy application to cloud server bug feature,7.0
+Write unit tests for authentication module bug refactor,21.2
+Build REST API for product catalog bug refactor,13.6
+Optimize SQL query performance doc refactor,11.8
+Build REST API for product catalog bug doc,10.1
+Design responsive frontend page bug refactor,6.6
+Integrate third-party email service bug doc,7.6
+Create database schema for inventory bug feature,13.2
+Optimize SQL query performance refactor doc,13.7
+Write unit tests for authentication module refactor bug,26.6
+Build REST API for product catalog bug refactor,10.6
+Develop admin dashboard with charts refactor feature,19.0
+Fix bug in payment gateway refactor doc,30.4
+Create database schema for inventory bug refactor,11.4
+Write unit tests for authentication module bug doc,11.6
+Integrate third-party email service refactor bug,12.7
+Implement user login with OAuth bug doc,24.2
+Build REST API for product catalog bug doc,7.2
+Build REST API for product catalog feature refactor,13.4
+Optimize SQL query performance bug refactor,17.2
+Optimize SQL query performance bug doc,23.0
+Write unit tests for authentication module bug refactor,17.6
+Create database schema for inventory feature doc,20.3
+Fix bug in payment gateway refactor feature,11.6
+Build REST API for product catalog doc feature,14.2
+Fix bug in payment gateway feature bug,23.3
+Optimize SQL query performance bug feature,11.0
+Develop admin dashboard with charts bug refactor,10.2
+Deploy application to cloud server bug refactor,13.2
+Integrate third-party email service bug feature,8.6
+Optimize SQL query performance bug doc,28.0
+Write unit tests for authentication module refactor doc,18.7
+Write unit tests for authentication module refactor doc,18.3
+Optimize SQL query performance bug doc,22.4
+Create database schema for inventory doc feature,9.8
+Write unit tests for authentication module feature refactor,22.9
+Optimize SQL query performance bug feature,7.4
+Write unit tests for authentication module refactor bug,17.5
+Build REST API for product catalog bug refactor,17.5
+Optimize SQL query performance bug feature,3.0
+Design responsive frontend page feature bug,12.1
+Build REST API for product catalog refactor doc,12.5
+Write unit tests for authentication module doc refactor,21.1
+Optimize SQL query performance refactor doc,9.2
+Optimize SQL query performance feature doc,8.6
+Develop admin dashboard with charts feature bug,8.6
+Integrate third-party email service doc refactor,15.6
+Create database schema for inventory feature bug,19.0
+Optimize SQL query performance refactor bug,8.7
+Create database schema for inventory bug doc,5.7
+Implement user login with OAuth feature bug,9.0
+Design responsive frontend page refactor feature,12.0
+Integrate third-party email service bug feature,17.0
+Build REST API for product catalog refactor feature,13.4
+Fix bug in payment gateway feature doc,23.6
+Create database schema for inventory doc refactor,12.3
+Fix bug in payment gateway bug doc,17.0
+Design responsive frontend page bug doc,32.1
+Create database schema for inventory feature doc,12.8
+Optimize SQL query performance feature doc,12.8
+Build REST API for product catalog feature doc,11.4
+Integrate third-party email service bug doc,5.2
+Develop admin dashboard with charts refactor feature,17.4
+Design responsive frontend page bug doc,29.0
+Deploy application to cloud server bug feature,7.2
+Deploy application to cloud server refactor doc,12.5
+Develop admin dashboard with charts refactor bug,17.0
+Build REST API for product catalog bug refactor,17.0
+Design responsive frontend page feature doc,12.9
+Fix bug in payment gateway feature doc,28.9
+Optimize SQL query performance doc refactor,8.3
+Design responsive frontend page feature doc,8.5
+Implement user login with OAuth feature doc,13.7
+Integrate third-party email service feature bug,15.4
+Create database schema for inventory doc feature,13.4
+Create database schema for inventory bug doc,10.4
+Integrate third-party email service refactor doc,8.3
+Develop admin dashboard with charts bug feature,11.8
+Optimize SQL query performance doc bug,14.8
+Build REST API for product catalog feature refactor,11.9
+Implement user login with OAuth bug doc,26.5
+Integrate third-party email service doc refactor,14.3
+Develop admin dashboard with charts doc bug,11.7
+Implement user login with OAuth doc bug,27.8
+Design responsive frontend page doc feature,7.9
+Create database schema for inventory refactor doc,12.8
+Develop admin dashboard with charts bug doc,5.2
+Write unit tests for authentication module doc feature,21.0
+Build REST API for product catalog feature doc,13.4
+Optimize SQL query performance refactor bug,13.7
+Fix bug in payment gateway refactor bug,30.4
+Integrate third-party email service bug doc,11.1
+Write unit tests for authentication module doc feature,19.6
+Develop admin dashboard with charts refactor bug,19.7
+Design responsive frontend page refactor bug,10.8
+Develop admin dashboard with charts doc refactor,12.5
+Integrate third-party email service bug refactor,14.8
+Optimize SQL query performance feature refactor,14.8
+Implement user login with OAuth refactor feature,10.0
+Integrate third-party email service doc refactor,18.1
+Design responsive frontend page bug feature,3.1
+Create database schema for inventory bug feature,11.2
+Design responsive frontend page refactor bug,11.9
+Create database schema for inventory doc feature,9.7
+Integrate third-party email service doc refactor,16.2
+Develop admin dashboard with charts bug refactor,16.0
+Develop admin dashboard with charts refactor doc,18.4
+Write unit tests for authentication module doc refactor,22.8
+Implement user login with OAuth refactor doc,2.9
+Integrate third-party email service feature bug,12.6
+Optimize SQL query performance feature refactor,8.7
+Fix bug in payment gateway refactor bug,21.5
+Write unit tests for authentication module feature bug,25.1
+Optimize SQL query performance doc feature,12.2
+Deploy application to cloud server bug doc,9.4
+Deploy application to cloud server bug feature,16.1
+Create database schema for inventory bug feature,15.1
+Develop admin dashboard with charts refactor bug,12.5
+Fix bug in payment gateway doc refactor,21.5
+Write unit tests for authentication module feature refactor,26.9
+Fix bug in payment gateway bug feature,20.3
+Create database schema for inventory doc bug,13.7
+Integrate third-party email service refactor bug,13.1
+Build REST API for product catalog bug refactor,15.4
+Implement user login with OAuth bug doc,27.1
+Optimize SQL query performance bug refactor,1.0
+Create database schema for inventory bug doc,4.6
+Create database schema for inventory doc feature,4.9
+Build REST API for product catalog bug refactor,8.5
+Develop admin dashboard with charts bug doc,9.4
+Develop admin dashboard with charts refactor bug,19.0
+Design responsive frontend page refactor bug,10.1
+Create database schema for inventory refactor doc,22.3
+Optimize SQL query performance feature bug,1.0
+Create database schema for inventory bug feature,13.6
+Deploy application to cloud server feature refactor,15.9
+Integrate third-party email service refactor doc,11.8
+Write unit tests for authentication module refactor doc,24.9
+Build REST API for product catalog bug refactor,11.9
+Deploy application to cloud server bug refactor,15.8
+Integrate third-party email service bug feature,10.4
+Integrate third-party email service doc feature,11.3
+Integrate third-party email service refactor doc,18.7
+Design responsive frontend page feature refactor,13.1
+Integrate third-party email service refactor doc,9.0
+Design responsive frontend page feature doc,7.9
+Deploy application to cloud server feature refactor,14.9
+Develop admin dashboard with charts bug doc,7.9
+Implement user login with OAuth doc refactor,9.0
+Write unit tests for authentication module refactor bug,25.0
+Integrate third-party email service feature bug,11.9
+Develop admin dashboard with charts refactor doc,11.4
+Deploy application to cloud server bug doc,3.8
+Build REST API for product catalog refactor feature,14.9
+Optimize SQL query performance feature doc,5.9
+Write unit tests for authentication module bug refactor,20.6
+Implement user login with OAuth doc refactor,15.9
+Integrate third-party email service refactor feature,14.1
+Write unit tests for authentication module doc bug,15.6
+Integrate third-party email service doc feature,16.4
+Develop admin dashboard with charts refactor feature,17.8
+Deploy application to cloud server bug refactor,11.6
+Develop admin dashboard with charts refactor bug,18.2
+Design responsive frontend page doc refactor,8.5
+Deploy application to cloud server feature refactor,12.9
+Fix bug in payment gateway bug refactor,27.8
+Optimize SQL query performance feature bug,3.4
+Build REST API for product catalog bug doc,1.0
+Implement user login with OAuth bug doc,22.0
+Write unit tests for authentication module feature doc,23.7
+Optimize SQL query performance refactor feature,14.3
+Optimize SQL query performance feature bug,9.5
+Build REST API for product catalog bug doc,4.2
+Deploy application to cloud server doc refactor,13.6
+Build REST API for product catalog doc feature,14.2
+Deploy application to cloud server doc feature,17.2
+Create database schema for inventory refactor doc,11.7
+Deploy application to cloud server doc refactor,14.1
+Implement user login with OAuth doc refactor,9.8
+Develop admin dashboard with charts doc feature,10.4
+Write unit tests for authentication module bug doc,10.5
+Optimize SQL query performance doc bug,18.2
+Deploy application to cloud server refactor doc,6.7
+Write unit tests for authentication module refactor doc,16.8
+Integrate third-party email service refactor doc,17.4
+Build REST API for product catalog bug feature,17.8
+Build REST API for product catalog bug refactor,11.0
+Integrate third-party email service feature bug,17.0
+Design responsive frontend page bug doc,26.2
+Deploy application to cloud server feature bug,13.3
+Optimize SQL query performance refactor doc,10.0
+Design responsive frontend page feature refactor,19.1
+Deploy application to cloud server feature bug,8.9
+Fix bug in payment gateway feature refactor,4.6
+Write unit tests for authentication module feature doc,18.2
+Implement user login with OAuth bug doc,24.2
