@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520">
+  <style>
+    .box { fill:#e8f1fb; stroke:#0f3d68; stroke-width:2; rx:8; }
+    .title { font: 700 14px Segoe UI, Arial; fill:#0f3d68; }
+    .label { font: 12px Segoe UI, Arial; fill:#123; }
+    .arrow { stroke:#334; stroke-width:2; marker-end:url(#arrow); fill:none; }
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#334"/>
+    </marker>
+  </defs>
+  <text x="20" y="30" class="title">Effort Estimation Architecture</text>
+
+  <rect class="box" x="30" y="60" width="160" height="70"/>
+  <text class="label" x="45" y="90">CSV / Kafka</text>
+  <text class="label" x="45" y="110">sources</text>
+
+  <rect class="box" x="250" y="50" width="220" height="100"/>
+  <text class="label" x="265" y="80">PostgreSQL layers</text>
+  <text class="label" x="265" y="100">raw → cleaned → features</text>
+  <text class="label" x="265" y="120">(+ enriched)</text>
+
+  <rect class="box" x="530" y="50" width="220" height="100"/>
+  <text class="label" x="545" y="80">Feature Store</text>
+  <text class="label" x="545" y="100">Offline: Postgres</text>
+  <text class="label" x="545" y="120">Online: Redis</text>
+
+  <rect class="box" x="250" y="220" width="220" height="100"/>
+  <text class="label" x="265" y="250">ML Training</text>
+  <text class="label" x="265" y="270">Classical + Hybrid GA</text>
+  <text class="label" x="265" y="290">artifacts/</text>
+
+  <rect class="box" x="530" y="220" width="220" height="100"/>
+  <text class="label" x="545" y="250">FastAPI Serving</text>
+  <text class="label" x="545" y="270">POST /predict</text>
+  <text class="label" x="545" y="290">health + latency</text>
+
+  <rect class="box" x="810" y="130" width="220" height="100"/>
+  <text class="label" x="825" y="160">Monitoring</text>
+  <text class="label" x="825" y="180">metrics / logs</text>
+  <text class="label" x="825" y="200">model quality</text>
+
+  <path class="arrow" d="M190,95 H245"/>
+  <path class="arrow" d="M470,100 H525"/>
+  <path class="arrow" d="M360,150 V215"/>
+  <path class="arrow" d="M470,270 H525"/>
+  <path class="arrow" d="M750,270 H805"/>
+  <path class="arrow" d="M640,150 V215"/>
+
+  <text class="label" x="30" y="400">Streaming: producer → Kafka(stories.raw) → consumer group → feature store (commit after write)</text>
+  <text class="label" x="30" y="430">Inference path: text → SBERT → FAISS top-k → GA weights → effort + neighbors</text>
+</svg>
