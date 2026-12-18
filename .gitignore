@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.env
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+.ipynb_checkpoints/
+
+# Models / large artifacts (keep structure via .gitkeep)
+models/artifacts/*
+!models/artifacts/.gitkeep
+
+# Data intermediates (raw CRM CSVs are tracked; regenerated files optional)
+data/processed/embeddings.npy
+data/processed/features.csv
+data/processed/cleaned_stories.csv
+data/processed/predictions_test.csv
+data/processed/stream_features.csv
+# keep experiment_results.json tracked for report reproducibility
+
+# Caches / local tooling (not for submission)
+.hf-cache/
+.pip-cache/
+.cursor/
+.tmp/
+**/__pycache__/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Docker volumes
+pgdata/
+redisdata/

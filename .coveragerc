@@ -1,0 +1,11 @@
+﻿[run]
+# train.py — CLI entrypoint (долгий SBERT/GA прогон); покрываются вызываемые модули
+omit =
+    src/models/train.py
+    */tests/*
+    */.venv/*
+
+[report]
+exclude_lines =
+    pragma: no cover
+    if __name__ == .__main__.:
